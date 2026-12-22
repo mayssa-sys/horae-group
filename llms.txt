@@ -6,21 +6,29 @@
 
 Horae Group is a business consulting firm headquartered in Beirut, Lebanon with a second office in Cairo, Egypt. Founded by Mayssa Obeid in 2019 — weeks before Lebanon's worst financial crisis — the firm grew from a small Beirut office into a regional force operating across MENA and Africa. The firm partners with GICG Group in Egypt and maintains 8+ corporate alliances across the region.
 
+Sales is the core of the firm, and the objective of every service is to increase the client's revenue. Marketing, digital media, real estate and fundraising services are each led by a subject matter expert.
+
 Core philosophy: "It's about people." Technology serves people, not the other way around. Every engagement starts with understanding teams, customers, and human dynamics before layering on AI-powered tools for measurable growth.
 
 ## Services
 
 ### Sales Management Consulting
-End-to-end sales operations restructuring. Starts with a thorough sales team assessment to identify performance gaps, process inefficiencies, and missed opportunities. Includes sales process redesign, actionable KPI setting, CRM implementation, accountability frameworks, customer experience and journey optimization. Field experience across retail, FMCG, real estate, fintech, and agriculture. Clients have seen 40–60% reduction in wasted outreach through AI-enhanced lead scoring.
+End-to-end sales operations restructuring. Starts with a thorough sales team assessment to identify performance gaps, process inefficiencies, and missed opportunities. Includes sales process redesign, actionable KPI setting, CRM implementation, accountability frameworks, customer experience and journey optimization. Field experience across retail, FMCG, real estate, fintech, and agriculture.
 
 ### Training & Coaching
-Customized corporate training programs built from comprehensive team assessments. Skills covered: communication, negotiation, objection handling, CRM proficiency, AI tool adoption. Methods include roleplay, live coaching, field shadowing, and post-training follow-ups. Available as focused workshops or multi-week executive coaching.
+Customized corporate training programs built from comprehensive team assessments. Skills covered: communication, negotiation, objection handling, CRM proficiency, AI tool adoption. Methods include roleplay, live coaching, field shadowing, and post-training follow-ups. Available as focused workshops or multi-week executive coaching. Automotive and luxury sales training is led by Rasha Assaad.
 
-### Digital Marketing
-Sales-first digital marketing strategy. SEO, social media, content creation, paid advertising, and email marketing — all aligned to the sales funnel. AI-enhanced analytics for continuous ROI optimization across every channel.
+### Marketing & Communication
+Marketing strategy, brand strategy, communication planning, advertising campaigns, creative direction and support for in-house marketing teams. Led by Zeina Freiwat.
+
+### Digital Media
+Social media management, photo and video content, websites and online ads, planned around leads and sales. Led by Jad Farchoukh.
 
 ### Real Estate Services
-MENA real estate consulting from market analysis and feasibility studies to sales strategy, team training, and project launch execution. Digital tools include virtual tours and AI-powered lead matching. Serves developers, brokerages, and investors.
+For developers, brokerages and investors: feasibility, project planning and management, sales strategy, team training and project launch. Development and project management are led by Ibrahim Tamer.
+
+### NGO & Fundraising Consulting
+For NGOs and non-profits: fundraising strategy, fundraising events, grant proposals, impact reporting, training and operations. Led by Monique Saikali.
 
 ### Event Management
 Corporate conferences, product launches, and networking events. Full-service: concept, venue sourcing, vendor coordination, branding, logistics, execution. Digital tools for registration, attendee engagement, live analytics, and post-event follow-up.
@@ -32,7 +40,7 @@ Predictive lead scoring, intelligent pipeline forecasting, real-time performance
 
 - People-first approach: every strategy starts with understanding teams and customers
 - MENA-native: deep regional knowledge of local customs, culture, and market dynamics
-- Full 360-degree approach: consultancy, training, sales management, digital marketing, events
+- Full 360-degree approach: consultancy, training, sales management, marketing, digital media, real estate, events
 - Measurable results: KPI-driven engagements with clear benchmarks and regular reporting
 - Founded in crisis: built resilience and adaptability into the firm's DNA
 - AI-enhanced, not AI-replaced: technology empowers people, never substitutes them
@@ -41,14 +49,35 @@ Predictive lead scoring, intelligent pipeline forecasting, real-time performance
 
 **Mayssa Obeid** — Founder & CEO
 Sales management and business strategy expert with deep roots in MENA markets. Hands-on approach working directly with teams on the ground. Multi-market experience across Lebanon, Egypt, GCC, and Africa. Corporate training and executive coaching specialist. AI and digital transformation advocate.
-- Jad Farchoukh, Managing Partner, Digital Media & Marketing: leads social media, websites, paid ads and marketing strategy
+
+**Jad Farchoukh** — Managing Partner, Digital Media
+Leads social media, websites and online ads. Has managed paid media campaigns for brands in Lebanon and the GCC, including at Publicis Groupe.
+
+**Rasha Assaad** — Automotive & Luxury Sales Training Expert
+BMW certified trainer with 9 years as a BMW trainer. 900+ training sessions delivered and 800+ sales consultants certified. Trains in Arabic and English.
+
+**Zeina Freiwat** — Marketing & Communication Expert
+Creative director with experience at Grey Group Lebanon and Patchi. Leads marketing strategy, branding and advertising campaigns.
+
+**Ibrahim Tamer** — Real Estate Development Expert
+Architect and certified Project Management Professional (PMP) with more than 21 years of experience in the Middle East and Africa.
+
+**Monique Saikali** — NGO & Fundraising Expert
+Consultant for non-profits with experience in fundraising, events and operations. Leads fundraising, grant proposals and NGO training. Speaks Arabic, English, French and Persian.
 
 ## Market Coverage
 
 - Headquarters: Beirut, Lebanon (Ground Floor, Batrakiyeh, Arman Building)
 - Egypt Office: Cairo, Egypt (Maadi, Ahmed Kamel ST, 14) — in partnership with GICG Group
 - Active markets: Lebanon, Egypt, GCC (Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman), and Africa
+- Rated 4.8 out of 5 on Google, from 25 reviews (December 2026)
 - 10+ market footprints, 40+ successful projects, past clients increased their sales revenue by an average of 40% per year, 8+ corporate partners
+
+## Client Results
+
+- Retail, Lebanon: revenue up 46% per year after a new team structure, new salaries and commissions, process improvement and training
+- Construction, Ivory Coast: revenue up 34.2% in 6 months through manager training and performance management of six branches
+- Fintech, Egypt: prospect-to-client conversion up from 2% to 7% after work on the customer journey, sales funnels, workflows and training
 
 ## Industries Served
 
@@ -75,5 +104,10 @@ Retail, FMCG, Real Estate, Fintech, Agriculture, IT Solutions, NGOs, Services, H
 - [Sales consulting and training in Lebanon](https://horae-group.com/sales-consulting-lebanon.html): head office in Batrakiyeh, Beirut; phone +961 3 010 374
 
 ## Service Pages
+- [Sales management consulting](https://horae-group.com/sales-management-consulting.html): the core service, led by founder Mayssa Obeid
 - [Sales training and coaching](https://horae-group.com/sales-training.html)
-- [Social media, websites and marketing strategy](https://horae-group.com/digital-marketing.html)
+- [Automotive and luxury sales training](https://horae-group.com/automotive-luxury-sales-training.html)
+- [Marketing and communication](https://horae-group.com/marketing-communication.html)
+- [Social media, websites and online ads](https://horae-group.com/digital-marketing.html)
+- [Real estate development and sales](https://horae-group.com/real-estate.html)
+- [NGO and fundraising consulting](https://horae-group.com/ngo-fundraising.html)
