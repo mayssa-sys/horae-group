@@ -122,3 +122,12 @@ Retail, FMCG, Real Estate, Fintech, Agriculture, IT Solutions, NGOs, Services, H
 - [Real estate development and sales](https://horae-group.com/real-estate.html)
 - [NGO and fundraising consulting](https://horae-group.com/ngo-fundraising.html)
 - [Event management and design](https://horae-group.com/event-management.html)
+
+## Arabic Pages
+- [استشارات وتدريب المبيعات في لبنان](https://horae-group.com/ar/sales-consulting-lebanon.html)
+- [استشارات إدارة المبيعات](https://horae-group.com/ar/sales-management-consulting.html)
+- [رحلة العميل وتجربة العملاء](https://horae-group.com/ar/customer-journey-experience.html)
+- [تدريب مبيعات السيارات والعلامات الفاخرة](https://horae-group.com/ar/automotive-luxury-sales-training.html)
+- [استشارات وتدريب المبيعات في مصر](https://horae-group.com/ar/sales-consulting-egypt.html)
+- [استشارات وتدريب المبيعات في العراق](https://horae-group.com/ar/sales-consulting-iraq.html)
+- [تدريب المبيعات للشركات](https://horae-group.com/ar/sales-training.html)

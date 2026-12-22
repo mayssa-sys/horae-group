@@ -1426,3 +1426,12 @@ h1, h2, h3, h4, h5, h6 {
 /* Linked card titles use the same colour as the others */
 .service-card h3 a { color:inherit; }
 .service-card h3 a:hover { color:var(--accent); }
+
+/* --- Arabic pages --- */
+[dir="rtl"] body, [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] .section-label { font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif; letter-spacing:0; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { line-height:1.45; }
+[dir="rtl"] .nav-logo { direction:ltr; }
+[dir="rtl"] .wa-float { right:auto; left:20px; }
+[dir="rtl"] .nav-links { gap:22px; }
+[dir="rtl"] .result-card .num, [dir="rtl"] .result strong { font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif; }
+@media (max-width:768px){ [dir="rtl"] .nav-links { right:auto; left:-100%; gap:18px; transition:left .4s ease; } [dir="rtl"] .nav-links.active { left:0; right:auto; } }
