@@ -1285,3 +1285,11 @@ h1, h2, h3, h4, h5, h6 {
 .wide-photo img { width:100%; height:auto; border-radius:20px; display:block; }
 .wide-photo figcaption { margin-top:12px; color:var(--muted); font-size:.95rem; }
 @media (max-width:768px){ .photo-pair.even{grid-template-columns:1fr} .photo-pair.even img{height:auto} .wide-photo img{height:220px;object-fit:cover} }
+
+.gallery { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:28px; }
+.gallery img { width:100%; height:auto; aspect-ratio:1.85; object-fit:cover; border-radius:20px; display:block; }
+@media (max-width:768px){ .gallery{grid-template-columns:1fr;gap:16px} }
+.photo-pair.groups { grid-template-columns:1fr 1fr; margin-top:24px; }
+.photo-pair.groups img { height:auto; aspect-ratio:2.14; }
+.gallery img { aspect-ratio:1.7; }
+@media (max-width:768px){ .photo-pair.groups{grid-template-columns:1fr;margin-top:16px} .photo-pair.groups img{height:auto} }
