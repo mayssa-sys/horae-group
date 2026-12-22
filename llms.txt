@@ -15,6 +15,9 @@ Core philosophy: "It's about people." Technology serves people, not the other wa
 ### Sales Management Consulting
 End to end sales operations restructuring. Starts with a thorough sales team assessment to identify performance gaps, process inefficiencies, and missed opportunities. Includes sales process redesign, actionable KPI setting, CRM implementation, accountability frameworks, customer experience and journey optimization. Field experience across retail, FMCG, real estate, fintech, and agriculture.
 
+### Customer Journey and Customer Experience
+Mapping and improving every step of the customer journey, sales funnels, service standards, after sales and loyalty, plus customer experience training for sales, service and leadership teams. Part of the sales core. Result: a fintech in Egypt raised its conversion of prospects into clients from 2% to 7%.
+
 ### Training & Coaching
 Customized corporate training programs built from comprehensive team assessments. Skills covered: communication, negotiation, objection handling, CRM proficiency, AI tool adoption. Methods include roleplay, live coaching, field shadowing, and follow up after the training. Available as focused workshops or longer executive coaching. Automotive and luxury sales training is led by Rasha Assaad.
 
@@ -108,6 +111,7 @@ Retail, FMCG, Real Estate, Fintech, Agriculture, IT Solutions, NGOs, Services, H
 
 ## Service Pages
 - [Sales management consulting](https://horae-group.com/sales-management-consulting.html): the core service, led by founder Mayssa Obeid
+- [Customer journey and customer experience](https://horae-group.com/customer-journey-experience.html)
 - [Sales training and coaching](https://horae-group.com/sales-training.html)
 - [Automotive and luxury sales training](https://horae-group.com/automotive-luxury-sales-training.html)
 - [Marketing and communication](https://horae-group.com/marketing-communication.html)

@@ -1419,3 +1419,6 @@ h1, h2, h3, h4, h5, h6 {
   .author-box { margin-top:32px; padding:18px; }
 }
 @media (max-width:768px){ .service-card[style*="padding:24px"] { padding:14px 18px !important; } .service-card[style*="padding:24px"] h3 { font-size:1.05rem; margin-bottom:4px !important; } }
+
+@media (min-width:769px){ .home-services.core .service-card, .home-services.core .service-card:first-child { grid-column:span 3; } }
+.results.one { grid-template-columns:minmax(0,560px); }
