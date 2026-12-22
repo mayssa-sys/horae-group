@@ -1451,3 +1451,6 @@ h1, h2, h3, h4, h5, h6 {
   .nav-toggle.active span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
   .nav-links { overflow-y:auto; }
 }
+
+/* Show the full expert portrait on phones */
+@media (max-width:768px){ .blog-page-hero .hero-photo img[style*="50% 100%"] { height:auto; aspect-ratio:1040/1026; } }
