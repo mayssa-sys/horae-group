@@ -1422,3 +1422,7 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (min-width:769px){ .home-services.core .service-card, .home-services.core .service-card:first-child { grid-column:span 3; } }
 .results.one { grid-template-columns:minmax(0,560px); }
+
+/* Linked card titles use the same colour as the others */
+.service-card h3 a { color:inherit; }
+.service-card h3 a:hover { color:var(--accent); }
