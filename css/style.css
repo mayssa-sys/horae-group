@@ -1442,3 +1442,12 @@ h1, h2, h3, h4, h5, h6 {
 [dir="rtl"] .footer-brand .nav-logo { direction:rtl; align-items:flex-start; }
 [dir="rtl"] .cta-box .btn-primary svg { transform:scaleX(-1); }
 [dir="rtl"] .nav-logo span { font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif !important; letter-spacing:0 !important; direction:rtl; }
+
+/* Phone menu button stays on top of the open menu and turns into an X */
+@media (max-width:768px){
+  .nav-toggle { position:relative; z-index:2; padding:12px 10px; margin:-12px -10px; }
+  .nav-toggle.active span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+  .nav-toggle.active span:nth-child(2) { opacity:0; }
+  .nav-toggle.active span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+  .nav-links { overflow-y:auto; }
+}

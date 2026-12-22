@@ -11,15 +11,26 @@ document.addEventListener('DOMContentLoaded', () => {
   const toggle = document.querySelector('.nav-toggle');
   const links = document.querySelector('.nav-links');
   if (toggle) {
-    toggle.addEventListener('click', () => {
-      links.classList.toggle('active');
-      toggle.classList.toggle('active');
-    });
+    const setMenu = (open) => {
+      links.classList.toggle('active', open);
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    };
+    setMenu(false);
+    toggle.addEventListener('click', () => setMenu(!links.classList.contains('active')));
+    // Close when tapping outside the menu, or with Escape
+    document.addEventListener('click', (e) => {
+      if (links.classList.contains('active') && !links.contains(e.target) && !toggle.contains(e.target)) {
+        e.preventDefault();
+        e.stopPropagation();
+        setMenu(false);
+      }
+    }, true);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
     // Close on link click
     links.querySelectorAll('a').forEach(a => {
       a.addEventListener('click', () => {
-        links.classList.remove('active');
-        toggle.classList.remove('active');
+        setMenu(false);
       });
     });
   }
