@@ -12,8 +12,8 @@
   --navy: #141d30;
   --slate: #1e2a45;
   --steel: #2a3a5c;
-  --muted: #6b7a99;
-  --light: #a0b0cc;
+  --muted: #a3b1cb;
+  --light: #bcc8de;
   --white: #e8ecf4;
   --pure-white: #ffffff;
 
@@ -1181,3 +1181,26 @@ h1, h2, h3, h4, h5, h6 {
 
   .services-grid { grid-template-columns: 1fr; }
 }
+
+/* --- Floating WhatsApp button --- */
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 900;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #128c4b;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+}
+.wa-float:hover { color: #fff; background: #0e743e; }
+.wa-float:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* Partner names were too faint to read */
+.partners-logos { opacity: 1 !important; }
+.partners-logos span { opacity: 1 !important; color: var(--light) !important; }
