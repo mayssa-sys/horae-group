@@ -1293,3 +1293,6 @@ h1, h2, h3, h4, h5, h6 {
 .photo-pair.groups img { height:auto; aspect-ratio:2.14; }
 .gallery img { aspect-ratio:1.7; }
 @media (max-width:768px){ .photo-pair.groups{grid-template-columns:1fr;margin-top:16px} .photo-pair.groups img{height:auto} }
+.gallery figure { margin:0; }
+.gallery figcaption { margin-top:8px; font-size:.95rem; color:var(--muted); }
+.nav-logo .logo-text span { font-size:inherit !important; }
