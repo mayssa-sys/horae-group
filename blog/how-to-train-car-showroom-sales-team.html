@@ -104,9 +104,9 @@
   ]
 }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
   <link rel="stylesheet" href="../css/style.css?v=19">
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 </head>
@@ -137,7 +137,7 @@
   </section>
   <section class="blog-post-content article">
     <div class="container">
-      <img class="article-img" src="../images/blog-showroom.jpg" alt="Illustration of a sales consultant and a customer beside a car in a showroom">
+      <img class="article-img" src="../images/blog-showroom.jpg" alt="Illustration of a sales consultant and a customer beside a car in a showroom" width="1200" height="600" srcset="../images/w/blog-showroom-480.webp 480w, ../images/w/blog-showroom-720.webp 720w, ../images/w/blog-showroom-960.webp 960w, ../images/w/blog-showroom-1200.webp 1200w" sizes="(max-width:768px) 93vw, 712px" fetchpriority="high">
       <div class="key-box"><h2>In short</h2><p>To train a car showroom sales team, start by watching how people sell today. Then train six skills in the order the customer lives them: welcome, discovery, product presentation, test drive, negotiation and follow up. Use short practical sessions, coach on the showroom floor every week, and track a few numbers such as test drives, offers and closed sales.</p></div>
 
 <p>Many showroom teams know their cars very well. They can list every engine, option and finish. But customers often arrive having already read all of that online. What they can’t find online is someone who listens, advises and makes the decision easier. That is what good training should build.</p>
@@ -166,7 +166,7 @@
 <h3>How long does it take to train a car sales team?</h3><p>A focused program can run over about four weeks with short weekly sessions, followed by regular coaching. New sales consultants usually need longer.</p>
 <h3>Should showroom training be online or face to face?</h3><p>Skills such as the welcome, the presentation and the test drive are best practiced face to face. Online sessions work well for knowledge, refreshers and follow up.</p>
 <h3>Who should be trained first, managers or sales consultants?</h3><p>Managers first, or both at the same time. Managers keep the new habits alive by coaching every day.</p>
-<div class="author-box"><img src="../images/rasha-assaad.jpg" alt="Rasha Assaad"><div><p><strong>Rasha Assaad</strong><br><span>Automotive &amp; Luxury Sales Training Expert, Horae Group</span></p><p>Rasha is a BMW certified trainer. She has delivered more than 900 training sessions and certified more than 800 sales consultants.</p><p>See our <a href="../automotive-luxury-sales-training.html">automotive and luxury sales training</a>.</p></div></div>
+<div class="author-box"><img src="../images/rasha-assaad.jpg" alt="Rasha Assaad" width="1040" height="1026" srcset="../images/w/rasha-assaad-480.webp 480w, ../images/w/rasha-assaad-720.webp 720w, ../images/w/rasha-assaad-1040.webp 1040w" sizes="(max-width:768px) 29vw, 112px" loading="lazy"><div><p><strong>Rasha Assaad</strong><br><span>Automotive &amp; Luxury Sales Training Expert, Horae Group</span></p><p>Rasha is a BMW certified trainer. She has delivered more than 900 training sessions and certified more than 800 sales consultants.</p><p>See our <a href="../automotive-luxury-sales-training.html">automotive and luxury sales training</a>.</p></div></div>
 <div style="margin-top:40px;"><a href="https://wa.me/9613010374" class="btn-primary">Want this for your showroom? Talk to us</a></div>
     </div>
   </section>

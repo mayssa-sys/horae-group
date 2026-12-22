@@ -104,9 +104,9 @@
   ]
 }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
   <link rel="stylesheet" href="../css/style.css?v=19">
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 </head>
@@ -137,7 +137,7 @@
   </section>
   <section class="blog-post-content article">
     <div class="container">
-      <img class="article-img" src="../images/svc-ngo.jpg" alt="Illustration of two people, a heart and a fundraising goal">
+      <img class="article-img" src="../images/svc-ngo.jpg" alt="Illustration of two people, a heart and a fundraising goal" width="1200" height="600" srcset="../images/w/svc-ngo-480.webp 480w, ../images/w/svc-ngo-720.webp 720w, ../images/w/svc-ngo-960.webp 960w, ../images/w/svc-ngo-1200.webp 1200w" sizes="(max-width:768px) 93vw, 712px" fetchpriority="high">
       <div class="key-box"><h2>In short</h2><p>NGOs in Lebanon can find new donors in five main places: institutional grants, companies, the Lebanese diaspora, individual givers and fundraising events. Start with people who already know you, prepare a clear one page case with proof of your results, and check funding calls every week. Avoid depending on one donor: aim for at least three sources of income.</p></div>
 
 <p>Needs in Lebanon are high and many organizations are asking for support at the same time. Donors have to choose, and they often choose the organization that is clear, organized and easy to trust. That is good news for smaller NGOs, because none of this requires a big budget.</p>
@@ -162,7 +162,7 @@
 <h3>Where can NGOs in Lebanon find calls for proposals?</h3><p>Daleel Madani lists calls and funding opportunities for civil society in Lebanon. UN agencies and the European Union also publish calls on their own websites.</p>
 <h3>Can a small NGO get international funding?</h3><p>Yes, but some calls ask for several years of experience or proof of financial capacity. Smaller NGOs can apply as a partner of a larger organization, or start with smaller grants.</p>
 <h3>How many donors should an NGO have?</h3><p>There is no fixed number, but depending on one donor is risky. A good first goal is at least three different sources of income.</p>
-<div class="author-box"><img src="../images/monique-saikali.jpg" alt="Monique Saikali"><div><p><strong>Monique Saikali</strong><br><span>NGO &amp; Fundraising Expert, Horae Group</span></p><p>Monique is a consultant for nonprofits, with experience in fundraising, events and operations at a Lebanese NGO.</p><p>See our <a href="../ngo-fundraising.html">NGO and fundraising services</a>.</p></div></div>
+<div class="author-box"><img src="../images/monique-saikali.jpg" alt="Monique Saikali" width="1040" height="1026" srcset="../images/w/monique-saikali-480.webp 480w, ../images/w/monique-saikali-720.webp 720w, ../images/w/monique-saikali-1040.webp 1040w" sizes="(max-width:768px) 29vw, 112px" loading="lazy"><div><p><strong>Monique Saikali</strong><br><span>NGO &amp; Fundraising Expert, Horae Group</span></p><p>Monique is a consultant for nonprofits, with experience in fundraising, events and operations at a Lebanese NGO.</p><p>See our <a href="../ngo-fundraising.html">NGO and fundraising services</a>.</p></div></div>
 <div style="margin-top:40px;"><a href="https://wa.me/9613010374" class="btn-primary">Need help finding donors? Talk to us</a></div>
     </div>
   </section>

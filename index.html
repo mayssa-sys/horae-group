@@ -172,7 +172,7 @@
       },
       {
         "@type": "PostalAddress",
-        "streetAddress": "Maadi, Ahmed Kamel ST, 14",
+        "streetAddress": "14 C Ahmed Kamel, Al Lasilki, Maadi",
         "addressLocality": "Cairo",
         "addressCountry": "EG"
       }
@@ -378,9 +378,9 @@
   </script>
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/style.css?v=19">
@@ -394,7 +394,7 @@
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="container">
       <a href="/" class="nav-logo">
-        <img src="images/logo-nav.png" alt="Horae Group" style="height:50px;">
+        <img src="images/logo-nav.png" alt="Horae Group" style="height:50px;width:auto;" width="100" height="50">
         <span style="font-size:0.65rem;color:var(--accent);font-family:var(--font-mono);letter-spacing:2px;text-transform:uppercase;">People First. AI Supports.</span>
       </a>
       <ul class="nav-links">
@@ -439,7 +439,7 @@
           </div>
         </div>
       </div>
-      <figure class="hero-photo"><img src="images/mayssa-training.jpg" alt="Mayssa Obeid leading a training session"><figcaption><strong>Mayssa Obeid</strong>, Founder &amp; CEO, leading a training session</figcaption></figure>
+      <figure class="hero-photo"><img src="images/mayssa-training.jpg" alt="Mayssa Obeid leading a training session" width="900" height="1042" srcset="images/w/mayssa-training-480.webp 480w, images/w/mayssa-training-720.webp 720w, images/w/mayssa-training-900.webp 900w" sizes="(max-width:768px) 94vw, 441px" fetchpriority="high"><figcaption><strong>Mayssa Obeid</strong>, Founder &amp; CEO, leading a training session</figcaption></figure>
     </div></div>
   </section>
 
@@ -447,7 +447,7 @@
     <h2>Experience across industries and countries</h2>
     <p>We have delivered projects in Lebanon, Egypt, Saudi Arabia, Qatar, the UAE and Ivory Coast. Horae Group is also a registered consultant with the European Bank for Reconstruction and Development (EBRD) for micro, small and medium sized businesses.</p>
     <ul class="chips"><li>Real estate</li><li>Fintech</li><li>FMCG</li><li>Retail</li><li>Healthcare</li><li>Insurance</li><li>Microfinance</li><li>Agriculture</li><li>Technology</li><li>NGOs</li></ul>
-    <figure class="wide-photo"><img src="images/summit-group.jpg" alt="Large group of participants with Horae Group founder Mayssa Obeid after an event" loading="lazy"><figcaption>It’s about people: some of the participants we have worked with.</figcaption></figure>
+    <figure class="wide-photo"><img src="images/summit-group.jpg" alt="Large group of participants with Horae Group founder Mayssa Obeid after an event" loading="lazy" width="1600" height="545" srcset="images/w/summit-group-480.webp 480w, images/w/summit-group-720.webp 720w, images/w/summit-group-960.webp 960w, images/w/summit-group-1600.webp 1600w" sizes="(max-width:768px) 166vw, 1152px"><figcaption>It’s about people: some of the participants we have worked with.</figcaption></figure>
   </div></section>
   <section class="services" id="services">
     <div class="container">
@@ -459,7 +459,7 @@
       <h3 class="group-title">The core: sales</h3>
       <div class="services-grid home-services core">
         <div class="service-card fade-in">
-          <img src="images/svc-sales.jpg" alt="Horae Group meeting with a sales team" class="service-card-img">
+          <img src="images/svc-sales.jpg" alt="Horae Group meeting with a sales team" class="service-card-img" width="900" height="360" srcset="images/w/svc-sales-480.webp 480w, images/w/svc-sales-720.webp 720w, images/w/svc-sales-900.webp 900w" sizes="(max-width:768px) 89vw, 500px" loading="lazy">
           <h3>Sales Management Consulting</h3>
           <div class="service-text">
             <p>We roll up our sleeves and work alongside your team to deliver real results. Starting with a thorough sales team assessment, we identify performance gaps, process inefficiencies, and missed opportunities, then restructure your entire operation for growth.</p>
@@ -472,7 +472,7 @@
         </div>
 
         <div class="service-card fade-in">
-          <img src="images/svc-journey.jpg" alt="Illustration of a customer journey with five steps, from search to loyalty" class="service-card-img">
+          <img src="images/svc-journey.jpg" alt="Illustration of a customer journey with five steps, from search to loyalty" class="service-card-img" width="1200" height="600" srcset="images/w/svc-journey-480.webp 480w, images/w/svc-journey-720.webp 720w, images/w/svc-journey-960.webp 960w, images/w/svc-journey-1200.webp 1200w" sizes="(max-width:768px) 89vw, 490px" loading="lazy">
           <h3>Customer Journey &amp; Experience</h3>
           <div class="service-text">
             <p>Many sales are lost between two steps, not in the sales meeting. We study every step your customer takes, find where people leave, and fix it.</p>
@@ -485,7 +485,7 @@
         </div>
 
         <div class="service-card fade-in">
-          <img src="images/svc-training.jpg" alt="Mayssa Obeid speaking at a training session" class="service-card-img">
+          <img src="images/svc-training.jpg" alt="Mayssa Obeid speaking at a training session" class="service-card-img" width="900" height="450" srcset="images/w/svc-training-480.webp 480w, images/w/svc-training-720.webp 720w, images/w/svc-training-900.webp 900w" sizes="(max-width:768px) 89vw, 490px" loading="lazy">
           <h3>Training & Coaching</h3>
           <div class="service-text">
             <p>No two teams are the same. We start with a comprehensive assessment of your team, identifying skills gaps, understanding your culture, and diagnosing what's really holding performance back. Then we design a customized solution that fits your people.</p>
@@ -499,7 +499,7 @@
         </div>
 
         <div class="service-card fade-in">
-          <img src="images/svc-ai.jpg" alt="Sales dashboard illustration" class="service-card-img">
+          <img src="images/svc-ai.jpg" alt="Sales dashboard illustration" class="service-card-img" width="600" height="300" srcset="images/w/svc-ai-480.webp 480w, images/w/svc-ai-600.webp 600w" sizes="(max-width:768px) 89vw, 490px" loading="lazy">
           <h3>AI Powered Sales Optimization</h3>
           <div class="service-text">
             <p>For businesses ready to take the next step, we layer AI and automation on top of solid sales foundations. Predictive lead scoring, intelligent pipeline forecasting, and real time performance dashboards.</p>
@@ -513,7 +513,7 @@
       <h3 class="group-title">Around it: more ways to grow your revenue</h3>
       <div class="services-grid home-services ">
         <div class="service-card fade-in">
-          <img src="images/svc-marketing.jpg" alt="Marketing plan being drawn on paper" class="service-card-img">
+          <img src="images/svc-marketing.jpg" alt="Marketing plan being drawn on paper" class="service-card-img" width="600" height="300" srcset="images/w/svc-marketing-480.webp 480w, images/w/svc-marketing-600.webp 600w" sizes="(max-width:768px) 89vw, 400px" loading="lazy">
           <h3>Marketing &amp; Communication</h3>
           <div class="service-text">
             <p>We help you decide what to say, who to say it to and how to be remembered: marketing strategy, brand strategy, communication planning and advertising campaigns.</p>
@@ -526,7 +526,7 @@
         </div>
 
         <div class="service-card fade-in">
-          <img src="images/digital-media-shoot.jpg" alt="Behind the scenes of a digital media content shoot" class="service-card-img">
+          <img src="images/digital-media-shoot.jpg" alt="Behind the scenes of a digital media content shoot" class="service-card-img" width="1000" height="519" srcset="images/w/digital-media-shoot-480.webp 480w, images/w/digital-media-shoot-720.webp 720w, images/w/digital-media-shoot-1000.webp 1000w" sizes="(max-width:768px) 89vw, 386px" loading="lazy">
           <h3>Digital Media &amp; Design</h3>
           <div class="service-text">
             <p>We design your brand, manage your social media, create static and video content, build your website, run your online ads and help customers find you on Google and in AI tools (SEO, AEO and GEO). Everything is planned around one goal: bringing you more qualified leads and sales.</p>
@@ -539,7 +539,7 @@
         </div>
 
         <div class="service-card fade-in">
-          <img src="images/svc-realestate.jpg" alt="Real Estate Services" class="service-card-img">
+          <img src="images/svc-realestate.jpg" alt="Real Estate Services" class="service-card-img" width="600" height="300" srcset="images/w/svc-realestate-480.webp 480w, images/w/svc-realestate-600.webp 600w" sizes="(max-width:768px) 89vw, 400px" loading="lazy">
           <h3>Real Estate Services</h3>
           <div class="service-text">
             <p>We support real estate developers, brokerages and investors from the first study to the last sale: feasibility, project planning, sales strategy, team training and project launch.</p>
@@ -552,7 +552,7 @@
         </div>
 
         <div class="service-card fade-in">
-          <img src="images/svc-ngo.jpg" alt="Illustration of two people, a heart and a fundraising goal" class="service-card-img">
+          <img src="images/svc-ngo.jpg" alt="Illustration of two people, a heart and a fundraising goal" class="service-card-img" width="1200" height="600" srcset="images/w/svc-ngo-480.webp 480w, images/w/svc-ngo-720.webp 720w, images/w/svc-ngo-960.webp 960w, images/w/svc-ngo-1200.webp 1200w" sizes="(max-width:768px) 89vw, 490px" loading="lazy">
           <h3>NGO &amp; Fundraising</h3>
           <div class="service-text">
             <p>We help NGOs and nonprofits raise funds, run successful events and show donors the difference they make: fundraising strategy, grant proposals, impact reporting and training.</p>
@@ -565,7 +565,7 @@
         </div>
 
         <div class="service-card fade-in">
-          <img src="images/svc-events.jpg" alt="Mayssa Obeid speaking on stage at an event" class="service-card-img">
+          <img src="images/svc-events.jpg" alt="Mayssa Obeid speaking on stage at an event" class="service-card-img" width="584" height="370" srcset="images/w/svc-events-480.webp 480w, images/w/svc-events-584.webp 584w" sizes="(max-width:768px) 89vw, 490px" loading="lazy">
           <h3>Event Management</h3>
           <div class="service-text">
             <p>We plan and design corporate events, team building and brand activations, from conferences and product launches to company celebrations. Each event starts with your goals and your story.</p>
@@ -588,21 +588,21 @@
     <p class="section-subtitle">Each expert leads one field. Our experience in sales connects their work to your revenue.</p>
     <div class="experts">
       <article class="expert">
-        <img src="images/rasha-assaad.jpg" alt="Rasha Assaad, Automotive &amp; Luxury Sales Training Expert" width="1040" height="1026" loading="lazy">
+        <img src="images/rasha-assaad.jpg" alt="Rasha Assaad, Automotive &amp; Luxury Sales Training Expert" width="1040" height="1026" loading="lazy" srcset="images/w/rasha-assaad-480.webp 480w, images/w/rasha-assaad-720.webp 720w, images/w/rasha-assaad-1040.webp 1040w" sizes="(max-width:768px) 27vw, 270px">
         <h3>Rasha Assaad</h3>
         <p class="role">Automotive &amp; Luxury Sales Training Expert</p>
         <p>A BMW certified trainer who has delivered more than 900 training sessions. Rasha trains the sales teams of car dealerships and luxury brands.</p>
         <a class="card-link" href="automotive-luxury-sales-training.html">Automotive and luxury training →</a>
       </article>
       <article class="expert">
-        <img src="images/zeina-freiwat.jpg" alt="Zeina Freiwat, Marketing &amp; Communication Expert" width="1040" height="1026" loading="lazy">
+        <img src="images/zeina-freiwat.jpg" alt="Zeina Freiwat, Marketing &amp; Communication Expert" width="1040" height="1026" loading="lazy" srcset="images/w/zeina-freiwat-480.webp 480w, images/w/zeina-freiwat-720.webp 720w, images/w/zeina-freiwat-1040.webp 1040w" sizes="(max-width:768px) 27vw, 270px">
         <h3>Zeina Freiwat</h3>
         <p class="role">Marketing &amp; Communication Expert</p>
         <p>A creative director with experience at Grey Group Lebanon and Patchi. Zeina leads marketing strategy, branding and advertising campaigns.</p>
         <a class="card-link" href="marketing-communication.html">Marketing services →</a>
       </article>
       <article class="expert">
-        <img src="images/jad-farchoukh.jpg" alt="Jad Farchoukh, Managing Partner, Digital Media" width="1040" height="1026" loading="lazy">
+        <img src="images/jad-farchoukh.jpg" alt="Jad Farchoukh, Managing Partner, Digital Media" width="1040" height="1026" loading="lazy" srcset="images/w/jad-farchoukh-480.webp 480w, images/w/jad-farchoukh-720.webp 720w, images/w/jad-farchoukh-1040.webp 1040w" sizes="(max-width:768px) 27vw, 270px">
         <h3>Jad Farchoukh</h3>
         <p class="role">Managing Partner, Digital Media</p>
         <p>He has managed paid media campaigns for brands in Lebanon and the GCC, including as a performance marketing manager at Publicis Groupe. Jad leads social media, websites and online ads.</p>
@@ -610,28 +610,28 @@
         <a class="card-link" href="https://www.linkedin.com/in/JadFarchoukh" target="_blank" rel="noopener">Jad on LinkedIn →</a>
       </article>
       <article class="expert">
-        <img src="images/randa-mahfouz.jpg" alt="Randa Mahfouz, Brand &amp; Digital Design Expert" width="1040" height="1026" loading="lazy">
+        <img src="images/randa-mahfouz.jpg" alt="Randa Mahfouz, Brand &amp; Digital Design Expert" width="1040" height="1026" loading="lazy" srcset="images/w/randa-mahfouz-480.webp 480w, images/w/randa-mahfouz-720.webp 720w, images/w/randa-mahfouz-1040.webp 1040w" sizes="(max-width:768px) 27vw, 270px">
         <h3>Randa Mahfouz</h3>
         <p class="role">Brand &amp; Digital Design Expert</p>
         <p>A designer with over 15 years of experience for companies and NGOs. Randa leads branding, publications and digital design.</p>
         <a class="card-link" href="digital-marketing.html#design">Branding and design →</a>
       </article>
       <article class="expert">
-        <img src="images/ibrahim-tamer.jpg" alt="Ibrahim Tamer, Real Estate Development Expert" width="1040" height="1026" loading="lazy">
+        <img src="images/ibrahim-tamer.jpg" alt="Ibrahim Tamer, Real Estate Development Expert" width="1040" height="1026" loading="lazy" srcset="images/w/ibrahim-tamer-480.webp 480w, images/w/ibrahim-tamer-720.webp 720w, images/w/ibrahim-tamer-1040.webp 1040w" sizes="(max-width:768px) 27vw, 270px">
         <h3>Ibrahim Tamer</h3>
         <p class="role">Real Estate Development Expert</p>
         <p>An architect and certified project manager with more than 21 years of experience. Ibrahim leads real estate development and project management.</p>
         <a class="card-link" href="real-estate.html">Real estate services →</a>
       </article>
       <article class="expert">
-        <img src="images/monique-saikali.jpg" alt="Monique Saikali, NGO &amp; Fundraising Expert" width="1040" height="1026" loading="lazy">
+        <img src="images/monique-saikali.jpg" alt="Monique Saikali, NGO &amp; Fundraising Expert" width="1040" height="1026" loading="lazy" srcset="images/w/monique-saikali-480.webp 480w, images/w/monique-saikali-720.webp 720w, images/w/monique-saikali-1040.webp 1040w" sizes="(max-width:768px) 27vw, 270px">
         <h3>Monique Saikali</h3>
         <p class="role">NGO &amp; Fundraising Expert</p>
         <p>A consultant for nonprofits with experience in fundraising, events and operations. Monique leads fundraising, grant proposals and NGO training.</p>
         <a class="card-link" href="ngo-fundraising.html">NGO services →</a>
       </article>
       <article class="expert">
-        <img src="images/luccia-hajj.jpg" alt="Luccia Hajj, Event Planning &amp; Design Expert" width="1040" height="1026" loading="lazy">
+        <img src="images/luccia-hajj.jpg" alt="Luccia Hajj, Event Planning &amp; Design Expert" width="1040" height="1026" loading="lazy" srcset="images/w/luccia-hajj-480.webp 480w, images/w/luccia-hajj-720.webp 720w, images/w/luccia-hajj-1040.webp 1040w" sizes="(max-width:768px) 27vw, 270px">
         <h3>Luccia Hajj</h3>
         <p class="role">Event Planning &amp; Design Expert</p>
         <p>An event planner and designer with 14 years of experience. Luccia leads corporate events, team building and brand activations.</p>
@@ -684,7 +684,7 @@
             </div>
           </div>
         </div>
-        <div class="about-visual fade-in"><img src="images/its-about-people.jpg" alt="Mayssa Obeid beside a screen reading It's About People, Horae Group" style="border-radius:20px;display:block;margin-bottom:24px;">
+        <div class="about-visual fade-in"><img src="images/its-about-people.jpg" alt="Mayssa Obeid beside a screen reading It's About People, Horae Group" style="border-radius:20px;display:block;margin-bottom:24px;" width="1000" height="814" srcset="images/w/its-about-people-480.webp 480w, images/w/its-about-people-720.webp 720w, images/w/its-about-people-1000.webp 1000w" sizes="(max-width:768px) 94vw, 536px" loading="lazy">
           <div class="about-card">
             <div class="metric-grid">
               <div class="metric">
@@ -846,7 +846,7 @@
       </div>
       <div class="blog-grid">
         <a href="blog/how-to-train-car-showroom-sales-team.html" class="blog-card fade-in">
-          <div class="blog-card-image"><img src="images/blog-showroom.jpg" alt="Illustration of a sales consultant and a customer beside a car in a showroom"></div>
+          <div class="blog-card-image"><img src="images/blog-showroom.jpg" alt="Illustration of a sales consultant and a customer beside a car in a showroom" width="1200" height="600" srcset="images/w/blog-showroom-480.webp 480w, images/w/blog-showroom-720.webp 720w, images/w/blog-showroom-960.webp 960w, images/w/blog-showroom-1200.webp 1200w" sizes="(max-width:768px) 103vw, 400px" loading="lazy"></div>
           <div class="blog-card-body">
             <span class="tag">Automotive Sales</span>
             <h3>How to Train a Car Showroom Sales Team</h3>
@@ -855,7 +855,7 @@
           </div>
         </a>
         <a href="blog/how-to-choose-a-sales-training-company.html" class="blog-card fade-in">
-          <div class="blog-card-image"><img src="images/blog-choose-training.jpg" alt="Sales workshop with participants seated around a meeting room and a flipchart"></div>
+          <div class="blog-card-image"><img src="images/blog-choose-training.jpg" alt="Sales workshop with participants seated around a meeting room and a flipchart" width="1200" height="540" srcset="images/w/blog-choose-training-480.webp 480w, images/w/blog-choose-training-720.webp 720w, images/w/blog-choose-training-960.webp 960w, images/w/blog-choose-training-1200.webp 1200w" sizes="(max-width:768px) 114vw, 445px" loading="lazy"></div>
           <div class="blog-card-body">
             <span class="tag">Sales Training</span>
             <h3>How to Choose a Sales Training Company: 10 Questions to Ask</h3>
@@ -864,7 +864,7 @@
           </div>
         </a>
         <a href="blog/how-ngos-in-lebanon-can-find-new-donors.html" class="blog-card fade-in">
-          <div class="blog-card-image"><img src="images/svc-ngo.jpg" alt="Illustration of two people, a heart and a fundraising goal"></div>
+          <div class="blog-card-image"><img src="images/svc-ngo.jpg" alt="Illustration of two people, a heart and a fundraising goal" width="1200" height="600" srcset="images/w/svc-ngo-480.webp 480w, images/w/svc-ngo-720.webp 720w, images/w/svc-ngo-960.webp 960w, images/w/svc-ngo-1200.webp 1200w" sizes="(max-width:768px) 103vw, 400px" loading="lazy"></div>
           <div class="blog-card-body">
             <span class="tag">Fundraising</span>
             <h3>How NGOs in Lebanon Can Find New Donors</h3>
@@ -873,7 +873,7 @@
           </div>
         </a>
         <a href="blog/ai-impact-on-sales-2026.html" class="blog-card fade-in">
-          <div class="blog-card-image"><img src="images/blog-ai-sales.jpg" alt="Two colleagues discussing sales growth"></div>
+          <div class="blog-card-image"><img src="images/blog-ai-sales.jpg" alt="Two colleagues discussing sales growth" width="800" height="533" srcset="images/w/blog-ai-sales-480.webp 480w, images/w/blog-ai-sales-800.webp 800w" sizes="(max-width:768px) 79vw, 366px" loading="lazy"></div>
           <div class="blog-card-body">
             <span class="tag">AI & Sales</span>
             <h3>The Real Impact of AI on Sales in 2026</h3>
@@ -882,7 +882,7 @@
           </div>
         </a>
         <a href="blog/how-to-increase-inbound-clients.html" class="blog-card fade-in">
-          <div class="blog-card-image"><img src="images/blog-inbound.jpg" alt="Increase Inbound Clients"></div>
+          <div class="blog-card-image"><img src="images/blog-inbound.jpg" alt="Increase Inbound Clients" width="800" height="533" srcset="images/w/blog-inbound-480.webp 480w, images/w/blog-inbound-800.webp 800w" sizes="(max-width:768px) 79vw, 366px" loading="lazy"></div>
           <div class="blog-card-body">
             <span class="tag">Inbound Strategy</span>
             <h3>How to Increase Your Inbound Clients</h3>
@@ -891,7 +891,7 @@
           </div>
         </a>
         <a href="blog/how-to-win-the-client.html" class="blog-card fade-in">
-          <div class="blog-card-image"><img src="images/blog-win-client.jpg" alt="Win the Client"></div>
+          <div class="blog-card-image"><img src="images/blog-win-client.jpg" alt="Win the Client" width="800" height="600" srcset="images/w/blog-win-client-480.webp 480w, images/w/blog-win-client-800.webp 800w" sizes="(max-width:768px) 79vw, 366px" loading="lazy"></div>
           <div class="blog-card-body">
             <span class="tag">Sales Technique</span>
             <h3>Know How to Win the Client</h3>
@@ -906,7 +906,7 @@
   <!-- ========== FOUNDER ========== -->
   <section class="about" id="founder" style="padding:var(--section-padding);">
     <div class="container">
-      <div class="founder-split founder-white"><img src="images/mayssa-obeid.jpg" alt="Mayssa Obeid, founder of Horae Group" width="1040" height="1026">
+      <div class="founder-split founder-white"><img src="images/mayssa-obeid.jpg" alt="Mayssa Obeid, founder of Horae Group" width="1040" height="1026" srcset="images/w/mayssa-obeid-480.webp 480w, images/w/mayssa-obeid-720.webp 720w, images/w/mayssa-obeid-1040.webp 1040w" sizes="(max-width:768px) 94vw, 380px" loading="lazy">
         <div class="about-content fade-in">
           <span class="section-label">Leadership</span>
           <h2 class="section-title">Led by Mayssa Obeid</h2>
@@ -1036,7 +1036,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="nav-logo">
-            <img src="images/logo-nav.png" alt="Horae Group" style="height:36px;">
+            <img src="images/logo-nav.png" alt="Horae Group" style="height:36px;width:auto;" width="100" height="50">
           </div>
           <p>People first business consulting for MENA and Africa. Sales management, training & coaching, marketing, digital media, real estate and events, enhanced by AI.</p>
         </div>
@@ -1077,7 +1077,7 @@
           <h4 style="margin-top:24px;">Offices</h4>
           <ul>
             <li style="color:var(--muted);font-size:0.85rem;line-height:1.6;">🇱🇧 Ground Floor, Batrakiyeh, Arman Building, Beirut, Lebanon</li>
-            <li style="color:var(--muted);font-size:0.85rem;line-height:1.6;margin-top:8px;">🇪🇬 14 Ahmed Kamel Street, Maadi, Cairo, Egypt</li>
+            <li style="color:var(--muted);font-size:0.85rem;line-height:1.6;margin-top:8px;">🇪🇬 14 C Ahmed Kamel Street, Al Lasilki, Maadi, Cairo, Egypt</li>
           </ul>
         </div>
       </div>

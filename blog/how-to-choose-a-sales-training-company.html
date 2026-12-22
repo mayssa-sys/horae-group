@@ -104,9 +104,9 @@
   ]
 }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
   <link rel="stylesheet" href="../css/style.css?v=19">
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 </head>
@@ -137,7 +137,7 @@
   </section>
   <section class="blog-post-content article">
     <div class="container">
-      <img class="article-img" src="../images/blog-choose-training.jpg" alt="Sales workshop with participants seated around a meeting room and a flipchart">
+      <img class="article-img" src="../images/blog-choose-training.jpg" alt="Sales workshop with participants seated around a meeting room and a flipchart" width="1200" height="540" srcset="../images/w/blog-choose-training-480.webp 480w, ../images/w/blog-choose-training-720.webp 720w, ../images/w/blog-choose-training-960.webp 960w, ../images/w/blog-choose-training-1200.webp 1200w" sizes="(max-width:768px) 104vw, 792px" fetchpriority="high">
       <div class="key-box"><h2>In short</h2><p>Choose a sales training company that assesses your team before proposing a program, adapts the content to your market, practices real situations, and follows up after the sessions. Ask who will deliver the training, how results will be measured and what happens afterwards. Be careful with anyone who sends a full program and price before asking about your team.</p></div>
 
 <p>Sales training is easy to buy and hard to judge. Most proposals look alike: a list of topics, a number of days and a price. The difference only shows later, when your team either sells better or goes back to old habits. These ten questions help you see that difference before you sign.</p>
@@ -165,7 +165,7 @@
 <h3>How much does sales training cost?</h3><p>It depends on the number of people, the length of the program, how much is customized and whether follow up is included. Ask for a price after an assessment, and compare what is included, not only the daily rate.</p>
 <h3>How long before we see results from sales training?</h3><p>People can apply some skills in the first weeks. Lasting change usually needs months of practice and coaching, so agree on the follow up before you start.</p>
 <h3>Is one day of sales training enough?</h3><p>One day can introduce a skill or motivate a team. To change habits, you need practice and follow up over a longer period.</p>
-<div class="author-box"><img src="../images/mayssa-obeid.jpg" alt="Mayssa Obeid"><div><p><strong>Mayssa Obeid</strong><br><span>Founder &amp; CEO, Horae Group</span></p><p>Mayssa founded Horae Group in Beirut in 2019 and leads its sales consulting and training.</p><p>See our <a href="../sales-training.html">sales training programs</a>.</p></div></div>
+<div class="author-box"><img src="../images/mayssa-obeid.jpg" alt="Mayssa Obeid" width="1040" height="1026" srcset="../images/w/mayssa-obeid-480.webp 480w, ../images/w/mayssa-obeid-720.webp 720w, ../images/w/mayssa-obeid-1040.webp 1040w" sizes="(max-width:768px) 29vw, 112px" loading="lazy"><div><p><strong>Mayssa Obeid</strong><br><span>Founder &amp; CEO, Horae Group</span></p><p>Mayssa founded Horae Group in Beirut in 2019 and leads its sales consulting and training.</p><p>See our <a href="../sales-training.html">sales training programs</a>.</p></div></div>
 <div style="margin-top:40px;"><a href="https://wa.me/9613010374" class="btn-primary">Ask us your ten questions</a></div>
     </div>
   </section>
