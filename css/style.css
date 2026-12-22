@@ -1435,3 +1435,10 @@ h1, h2, h3, h4, h5, h6 {
 [dir="rtl"] .nav-links { gap:22px; }
 [dir="rtl"] .result-card .num, [dir="rtl"] .result strong { font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif; }
 @media (max-width:768px){ [dir="rtl"] .nav-links { right:auto; left:-100%; gap:18px; transition:left .4s ease; } [dir="rtl"] .nav-links.active { left:0; right:auto; } }
+
+[dir="rtl"] .hero-stat .number, [dir="rtl"] .metric .value { direction:ltr; font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif; }
+[dir="rtl"] .hero-stat .number, [dir="rtl"] .why-card, [dir="rtl"] .why-card * { text-align:right; }
+[dir="rtl"] summary, [dir="rtl"] summary *, [dir="rtl"] button, [dir="rtl"] .btn-primary, [dir="rtl"] .btn-secondary { font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif !important; }
+[dir="rtl"] .footer-brand .nav-logo { direction:rtl; align-items:flex-start; }
+[dir="rtl"] .cta-box .btn-primary svg { transform:scaleX(-1); }
+[dir="rtl"] .nav-logo span { font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif !important; letter-spacing:0 !important; direction:rtl; }
