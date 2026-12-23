@@ -1459,4 +1459,5 @@ h1, h2, h3, h4, h5, h6 {
 
 /* five cards in the sales core: 2 on top, 3 below */
 @media (min-width:1025px){ .home-services.core.five .service-card:nth-child(n+3) { grid-column:span 2; } .home-services.core.five .service-card:nth-child(n+3) .service-card-img { height:auto; aspect-ratio:2/1; } }
+@media (min-width:1025px){ .home-services.core.six .service-card, .home-services.core.six .service-card:first-child { grid-column:span 2; } .home-services.core.six .service-card-img { height:auto; aspect-ratio:2/1; } }
 @media (min-width:769px) and (max-width:1024px){ .home-services.core.five .service-card:last-child { grid-column:span 6; } }
